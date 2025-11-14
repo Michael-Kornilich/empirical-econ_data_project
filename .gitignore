@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Custom ignores
+REPORT.docx
+RESPONSE_PROMPT_MAPPING.docx
+LLM_LOG.docx
+.DS_Store
+*.csv
+*.dta
